@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheatsheet: Tables (HTML)</title>
+    <link href="styles.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <table>
+
+        <thead>
+            
+            <tr>
+
+                <th>Tag or attribute name</th>
+        
+                <th>Format</th>
+        
+                <th>Description</th>
+        
+        </tr>
+    </thead>
+
+        <tbody>
+
+                <tr>
+
+                    <th class="tag">table</th>
+        
+                    <td class="code">&lt;table&gt;</td>
+            
+                    <td class='description'>The &lt;table&gt; element is used to create a table. The contents of the table are written out row by row.</td>
+ 
+            </tr>
+                    
+                    <th class="tag">tr</th>
+                
+                    <td class="code">&lt;tr&gt;</td>
+            
+                    <td class='description'>You indicate the start of each row using the opening &lt;tr&gt; tag. &#40;The tr stands for table row&#41;<br>
+                        It is followed by one or more &lt;td&gt; elements &#40;one for each cell in that row&#41;.<br>
+                        At the end of the row you use a closing &lt;&#47;tr&gt; tag.</td>
+        
+                <tr>
+                    
+                    <th class="tag">td</th>
+                
+                    <td class="code">&lt;td&gt;</td>
+            
+                    <td class='description'>Each cell of a table is represented using a &lt;td&gt; element. &#40;The td stands for table data&#41;<br>
+                    At the end of each cell you use a closing &lt;&#47;td&gt; tag.</td>
+        
+            </tr>
+                        
+                <th class="tag">th</th>
+                    
+                <td class="code">&lt;th&gt;</td>
+        
+                <td class='description'>The &lt;th&gt; element is used just like the &lt;td&gt; element but its purpose is to represent the heading for either a column or a row. &#40;The th stands for table heading.&#41;<br>
+                    Even if a cell has no content, you should still use a &lt;td&gt; or &lt;th&gt; element to represent the presence of an empty cell otherwise the table will not render correctly. &#40;The first cell in the first row of this example shows an empty cell&#41;<br>
+                    Using &lt;th&gt; elements for headings helps people who use screen readers, improves the ability for search engines to index your pages, and also gives you greater control over the appearance of tables when you start to use CSS.</td>
+       
+                <tr>
+                        
+                    <th class="tag">thead</th>
+                    
+                    <td class="code">&lt;thead&gt;</td>
+            
+                    <td class='description'>The headings of the table should sit inside the the &lt;thead&gt; element.</td>
+    
+            </tr>
+                
+                <tr>
+                        
+                    <th class="tag">tbody</th>
+                    
+                    <td class="code">&lt;tbody&gt;</td>
+            
+                    <td class='description'>The body should sit inside the &lt;tbody&gt; element.</td>
+    
+            </tr>
+                
+
+                <tr>
+                        
+                    <th class="tag">tfoot</th>
+                    
+                    <td class="code">&lt;tfoot&gt;</td>
+            
+                    <td class='description'>The footer belongs inside the &lt;tfoot&gt; element.</td>
+            
+    </tbody>
+
+        <tfoot>
+            <td colspan="3"><br>Source: John Duckett's "HTML & CSS. Design and build websites."<br><br></td>
+    </tfoot>
+</table>
+</body>
+</html>

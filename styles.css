@@ -1,0 +1,38 @@
+body {
+    background-color: bisque;
+   
+}
+
+table {
+    border: 2px solid black;
+
+}
+
+thead {
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+td, th {
+    border: 1px solid black;
+}
+
+.tag {
+    color: navy;
+    font-weight: bold;
+}
+
+.code {
+    font-family: monospace;
+    font-style: italic;
+    background-color: gray;
+}
+
+
+.description {
+    color: grey;
+}
+
+tfoot {
+    font-style: italic;
+}
